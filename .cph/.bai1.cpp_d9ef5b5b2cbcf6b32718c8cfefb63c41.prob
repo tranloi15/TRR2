@@ -1,0 +1,1 @@
+{"name":"Local: bai1","url":"d:\\TRR2\\bai1.cpp","tests":[{"id":1776353917283,"input":"5\n\n0 1 1 0 0\n\n1 0 1 0 0\n\n1 1 0 0 0\n\n0 0 0 0 1\n\n0 0 0 1 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\TRR2\\bai1.cpp","group":"local","local":true}
